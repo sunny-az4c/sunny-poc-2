@@ -1,0 +1,41 @@
+garage_id,name,city,network,is_synthetic
+GAR-301,Royal Car Care Mumbai,Mumbai,no,1
+GAR-302,Royal Auto Works Pune,Pune,yes,1
+GAR-303,Highway Autocraft Nashik,Nashik,yes,1
+GAR-304,Galaxy Autocraft Bengaluru,Bengaluru,yes,1
+GAR-305,Galaxy Auto Works Mysuru,Mysuru,no,1
+GAR-306,Shree Autocraft Chennai,Chennai,yes,1
+GAR-307,Royal Motors Coimbatore,Coimbatore,yes,1
+GAR-308,Prime Motors Hyderabad,Hyderabad,yes,1
+GAR-309,Galaxy Motors Delhi,Delhi,no,1
+GAR-310,Galaxy Car Care Noida,Noida,yes,1
+GAR-311,Metro Body Shop Jaipur,Jaipur,yes,1
+GAR-312,Prime Car Care Kolkata,Kolkata,yes,1
+GAR-313,Speedway Body Shop Mumbai,Mumbai,no,1
+GAR-314,Royal Car Care Pune,Pune,yes,1
+GAR-315,Royal Autocraft Nashik,Nashik,yes,1
+GAR-316,Prime Car Care Bengaluru,Bengaluru,yes,1
+GAR-317,Galaxy Auto Works Mysuru,Mysuru,no,1
+GAR-318,Prime Motors Chennai,Chennai,yes,1
+GAR-319,Speedway Car Care Coimbatore,Coimbatore,yes,1
+GAR-320,Galaxy Body Shop Hyderabad,Hyderabad,yes,1
+GAR-321,Royal Body Shop Delhi,Delhi,no,1
+GAR-322,Galaxy Motors Noida,Noida,yes,1
+GAR-323,Highway Autocraft Jaipur,Jaipur,yes,1
+GAR-324,Galaxy Body Shop Kolkata,Kolkata,yes,1
+GAR-325,Prime Body Shop Mumbai,Mumbai,no,1
+GAR-326,Galaxy Autocraft Pune,Pune,yes,1
+GAR-327,Shree Autocraft Nashik,Nashik,yes,1
+GAR-328,Metro Auto Works Bengaluru,Bengaluru,yes,1
+GAR-329,Shree Autocraft Mysuru,Mysuru,no,1
+GAR-330,Royal Autocraft Chennai,Chennai,yes,1
+GAR-331,Highway Body Shop Coimbatore,Coimbatore,yes,1
+GAR-332,City Body Shop Hyderabad,Hyderabad,yes,1
+GAR-333,Metro Motors Delhi,Delhi,no,1
+GAR-334,Galaxy Body Shop Noida,Noida,yes,1
+GAR-335,Prime Autocraft Jaipur,Jaipur,yes,1
+GAR-336,Highway Car Care Kolkata,Kolkata,yes,1
+GAR-337,Galaxy Body Shop Mumbai,Mumbai,no,1
+GAR-338,Highway Auto Works Pune,Pune,yes,1
+GAR-339,Prime Car Care Nashik,Nashik,yes,1
+GAR-340,Shree Motors Bengaluru,Bengaluru,yes,1

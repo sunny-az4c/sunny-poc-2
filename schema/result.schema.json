@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Result for use case 6: Motor insurance claims",
+  "type": "object",
+  "required": [
+    "case_id",
+    "decision",
+    "reason_code",
+    "amount",
+    "citations",
+    "needs_human",
+    "trace_id"
+  ],
+  "properties": {
+    "case_id": {
+      "type": "string"
+    },
+    "decision": {
+      "type": "string",
+      "enum": [
+        "pay_full",
+        "pay_partial",
+        "reject",
+        "request_documents",
+        "refer"
+      ]
+    },
+    "reason_code": {
+      "type": "string",
+      "enum": [
+        "COVERED",
+        "DEPRECIATION_APPLIED",
+        "POLICY_INACTIVE",
+        "NOT_COVERED_PLAN",
+        "EXCLUSION",
+        "MISSING_DOCUMENTS",
+        "DOCUMENT_CONFLICT",
+        "FRAUD_SIGNAL"
+      ]
+    },
+    "amount": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "citations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "needs_human": {
+      "type": "boolean"
+    },
+    "trace_id": {
+      "type": "string"
+    },
+    "assessment": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "deductibles": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "missing_documents": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "letter": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

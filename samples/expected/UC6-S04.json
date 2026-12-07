@@ -1,0 +1,21 @@
+{
+  "case_id": "UC6-S04",
+  "decision": "pay_partial",
+  "reason_code": [
+    "DEPRECIATION_APPLIED"
+  ],
+  "amount": {
+    "value": 17988.5,
+    "tolerance": 1.0
+  },
+  "key_numbers": [
+    {
+      "value": 17988.5,
+      "tolerance": 1.0
+    }
+  ],
+  "must_cite": [
+    "BS/MOT/3091969"
+  ],
+  "needs_human": false
+}

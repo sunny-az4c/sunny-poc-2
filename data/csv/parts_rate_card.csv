@@ -1,0 +1,21 @@
+part,material,max_rate_inr,is_synthetic
+Front bumper,plastic,9500.0,1
+Rear bumper,plastic,8800.0,1
+Headlamp assembly,plastic,7200.0,1
+Tail lamp,plastic,3400.0,1
+Bonnet,metal,14500.0,1
+Front door (left),metal,16000.0,1
+Front door (right),metal,16000.0,1
+Rear door (left),metal,15000.0,1
+Front fender,metal,6800.0,1
+Radiator,metal,9800.0,1
+Windshield,glass,11500.0,1
+Rear windshield,glass,9000.0,1
+Side mirror,plastic,4200.0,1
+Tyre,rubber,5600.0,1
+Front grille,plastic,3900.0,1
+Dicky door,metal,13500.0,1
+Quarter panel,metal,12500.0,1
+Fog lamp,plastic,2200.0,1
+Door glass,glass,3800.0,1
+Suspension strut,metal,7400.0,1
